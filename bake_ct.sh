@@ -1,6 +1,6 @@
 #!/bin/bash
 app_name="jfkhome"
-OS_TEMPLATE="truenas-nfs:vztmpl/debian-13-golden.tar.zst"
+OS_TEMPLATE="truenas-nfs:vztmpl/debian-trixie-golden.tar.zst"
 VMID="9000"
 env="$1"        # 'dev' or 'prod'
 OUTPUT="jfkhome-${env}-golden"
